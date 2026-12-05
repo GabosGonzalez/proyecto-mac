@@ -1,0 +1,13 @@
+name: ProyectoMatematica
+title: ProyectoMatematica
+username: gaboxdev
+account: gaboxdev
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18584785
+appGuid:
+bundleId: 12902871
+url: https://gaboxdev.shinyapps.io/ProyectoMatematica/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
